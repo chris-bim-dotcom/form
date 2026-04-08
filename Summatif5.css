@@ -1,0 +1,38 @@
+body{
+	font-family: Arial, sans-serif;
+	margin: 2px;
+	background-color: #dbd3cc;
+}
+
+.container{
+	max-width: 400px;
+	background-color: #fff;
+	padding: 20px;
+	border-radius: 8px;
+	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+	margin: auto;
+	margin-top: 50px;
+}
+
+label{
+	display: block;
+	margin-top: 10px;
+	font-weight: bold;
+}
+
+.result{
+	margin-top: 20px;
+	padding: 10px;
+	background-color: #8c8c8c;
+	border-radius: 8px;
+	font-weight: bold;
+	white-space: pre-line;
+}
+
+.button{
+	background-color: #8c8c8c;
+	margin-top: 20px;
+	height: 50px;
+	width: 170px;
+	margin-left: 20px
+}
